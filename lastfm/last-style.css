@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Estilos gerais */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #121212;
+    color: #F0F0F0;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Botão de Voltar */
+.back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #8A2BE2;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+.back-button i {
+    margin-right: 8px;
+}
+
+/* Container Principal */
+.container-musica {
+    background-color: #1E1E1E;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border-top: 5px solid #8A2BE2;
+}
+
+/* Área de Busca */
+.area-busca {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#artista-input {
+    flex-grow: 1;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    background-color: #2a2a2a;
+    color: #F0F0F0;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+#artista-input:focus {
+    border-color: #8A2BE2;
+}
+
+#buscar-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+    color: #FFF;
+    background-color: #8A2BE2;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#buscar-btn:hover {
+    background-color: #9932CC;
+}
+
+/* --- Área de Resultados --- */
+#resultado.hidden {
+    display: none;
+}
+
+#info-artista {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+#artista-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #8A2BE2;
+}
+
+#artista-nome {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+#artista-tags span {
+    display: inline-block;
+    background-color: #333;
+    color: #ddd;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.8em;
+    margin-right: 5px;
+    margin-top: 10px;
+}
+
+#artista-bio {
+    border-left: 3px solid #8A2BE2;
+    padding-left: 15px;
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+.colunas-info {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.coluna {
+    flex: 1;
+}
+
+.coluna h2 {
+    color: #8A2BE2;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+/* Estilo das listas */
+#top-musicas, #artistas-similares {
+    list-style: none;
+    padding: 0;
+}
+
+#top-musicas li, #artistas-similares li {
+    background-color: #2a2a2a;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 8px;
+    transition: background-color 0.2s ease;
+}
+
+#artistas-similares li:hover {
+    background-color: #8A2BE2;
+    cursor: pointer;
+}
+
+#mensagem {
+    font-size: 1.2em;
+    text-align: center;
+    padding: 40px 0;
+}

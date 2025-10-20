@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Explorer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%238A2BE2'/><text x='50' y='55' font-size='40' fill='white' text-anchor='middle' dominant-baseline='middle' font-family='Poppins, sans-serif' font-weight='600'>API</text></svg>">
+    <link rel="stylesheet" href="last-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <a href="../home/index.html" class="back-button"><i class="fas fa-arrow-left"></i> Voltar</a>
+
+    <div class="container-musica">
+        <div class="area-busca">
+            <input type="text" id="artista-input" placeholder="Digite o nome de um artista...">
+            <button id="buscar-btn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div id="resultado" class="hidden">
+            <div id="info-artista">
+                <img id="artista-img" src="" alt="Foto do Artista">
+                <div>
+                    <h1 id="artista-nome"></h1>
+                    <div id="artista-tags"></div>
+                </div>
+            </div>
+            <p id="artista-bio"></p>
+
+            <div class="colunas-info">
+                <div class="coluna">
+                    <h2>Top Músicas</h2>
+                    <ol id="top-musicas"></ol>
+                </div>
+                <div class="coluna">
+                    <h2>Artistas Similares</h2>
+                    <ul id="artistas-similares"></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div id="mensagem"></div>
+    </div>
+
+    <script src="last-script.js"></script>
+</body>
+</html>

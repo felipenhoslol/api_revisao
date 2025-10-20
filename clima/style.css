@@ -1,0 +1,105 @@
+/* Importa uma fonte moderna do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Estilos gerais da página */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #121212; /* Fundo quase preto, mais suave que o preto total */
+    color: #F0F0F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container principal da aplicação */
+.container-clima {
+    background-color: #1E1E1E; /* Cinza bem escuro para o "card" */
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    border-top: 5px solid #8A2BE2; /* Destaque roxo no topo */
+    width: 90%;
+    max-width: 400px; /* Impede que fique muito largo em telas grandes */
+}
+
+/* Área de busca (input + botão) */
+.area-busca {
+    display: flex;
+    gap: 10px; /* Espaço entre o input e o botão */
+    margin-bottom: 30px;
+}
+
+/* Estilo do campo de texto */
+#cidade-input {
+    flex-grow: 1; /* Faz o input ocupar o espaço disponível */
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    background-color: #2a2a2a;
+    color: #F0F0F0;
+    outline: none; /* Remove a borda azul padrão ao clicar */
+    transition: border-color 0.3s ease;
+}
+
+#cidade-input::placeholder {
+    color: #888;
+}
+
+#cidade-input:focus {
+    border-color: #8A2BE2; /* Borda fica roxa quando o campo está selecionado */
+}
+
+/* Estilo do botão */
+#buscar-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFF;
+    background-color: #8A2BE2; /* Cor principal roxa */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#buscar-btn:hover {
+    background-color: #9932CC; /* Roxo um pouco mais escuro ao passar o mouse */
+    transform: translateY(-2px); /* Efeito de "levantar" */
+}
+
+/* Área de exibição do resultado */
+#exibicao-clima {
+    /* Garante uma altura mínima para não "pular" a tela */
+    min-height: 120px; 
+}
+
+#cidade {
+    font-size: 32px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    color: #FFF;
+}
+
+#temperatura {
+    font-size: 48px;
+    font-weight: 600;
+    margin: 0;
+    color: #8A2BE2; /* Temperatura com destaque em roxo */
+}
+
+.back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #8A2BE2;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+.back-button i {
+    margin-right: 8px;
+}
