@@ -17,6 +17,8 @@
             <button id="buscar-btn"><i class="fas fa-search"></i></button>
         </div>
 
+        <div id="mensagem" class="hidden"></div>
+
         <div id="resultado" class="hidden">
             <div id="info-artista">
                 <img id="artista-img" src="" alt="Foto do Artista">
@@ -29,17 +31,19 @@
 
             <div class="colunas-info">
                 <div class="coluna">
-                    <h2>Top Músicas</h2>
+                    <h2><i class="fas fa-music"></i> Top Músicas</h2>
                     <ol id="top-musicas"></ol>
                 </div>
                 <div class="coluna">
-                    <h2>Artistas Similares</h2>
+                    <h2><i class="fas fa-compact-disc"></i> Top Álbuns</h2>
+                    <ul id="top-albuns"></ul>
+                </div>
+                <div class="coluna">
+                    <h2><i class="fas fa-users"></i> Artistas Similares</h2>
                     <ul id="artistas-similares"></ul>
                 </div>
             </div>
         </div>
-        
-        <div id="mensagem"></div>
     </div>
 
     <script src="last-script.js"></script>

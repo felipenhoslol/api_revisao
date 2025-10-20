@@ -17,12 +17,40 @@
             <button id="buscar-btn">Procurar</button>
         </div>
 
-        <div id="exibicao-clima">
-            <h1 id="cidade"></h1>
-            <p id="temperatura"></p>
+        <div id="mensagem-info" class="hidden"></div>
+
+        <div id="clima-resultado" class="hidden">
+            <div id="cabecalho-clima">
+                <h1 id="cidade"></h1>
+                <div class="clima-descricao">
+                    <img id="clima-icone" src="" alt="Ícone do Clima">
+                    <span id="descricao"></span>
+                </div>
+            </div>
+
+            <div class="temperatura-principal">
+                <p id="temperatura"></p>
+                <span id="sensacao-termica"></span>
+            </div>
+            
+            <div class="detalhes-extras">
+                <div class="detalhe-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span>Umidade</span>
+                        <p id="umidade"></p>
+                    </div>
+                </div>
+                <div class="detalhe-item">
+                    <i class="fas fa-wind"></i>
+                    <div>
+                        <span>Vento</span>
+                        <p id="vento"></p>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
     <script src="script.js"></script>
 </body>
-</html>
